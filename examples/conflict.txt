@@ -1,0 +1,8 @@
+Synthetic configuration:
+<<<<<<< current
+color = blue
+||||||| ancestor
+color = gray
+=======
+color = green
+>>>>>>> incoming

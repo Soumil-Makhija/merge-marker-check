@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merge-marker-check"
+version = "0.1.0"
+description = "Read-only bounded-line scanning for unresolved Git merge markers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+merge-marker-check = "merge_marker_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
